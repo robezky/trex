@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TREX IR prototyp</title>
+<meta name="claude:search" content="Prototyp strony głównej relacji inwestorskich spółki TREX S.A. (marka TREX SPORT) w wersji polskiej i angielskiej. Modułowy układ kafli bento: kurs akcji, najnowszy raport, kalendarium, kluczowe dane finansowe i operacyjne, mapa rynków UE, schody wzrostu przychodów, centra informacji, film i zapis na alerty. Żółto-czarna kolorystyka marki, zaokrąglone kafle, wersja jasna i ciemna.">
+<link rel="stylesheet" href="assets/css/trex.css">
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">Przejdź do treści</a>
+<div class="wrap">
+
+<header class="hdr" id="hdr">
+<a class="hdr__brand" href="#main" aria-label="TREX SPORT — strona główna IR">
+<img class="logo-b" src="assets/img/trex-sport-horizontal-black.png" alt="TREX SPORT" width="155" height="18">
+<img class="logo-w" src="assets/img/trex-sport-horizontal-white.png" alt="TREX SPORT" width="155" height="18">
+</a>
+<nav class="nav" id="nav" aria-label="Menu główne"><ul class="nav__list" id="navList"></ul></nav>
+<div class="tools">
+<div class="lang" role="group" aria-label="Język / Language">
+<button type="button" data-lang="pl" aria-pressed="true">PL</button>
+<button type="button" data-lang="en" aria-pressed="false">EN</button>
+</div>
+<button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="nav" data-en="Menu">Menu</button>
+</div>
+</header>
+
+<main id="main">
+<div class="grid">
+<section class="card card--y hero c8" aria-labelledby="h1">
+<img class="hero__mark" src="assets/img/tx-sygnet-black.png" alt="" aria-hidden="true">
+<div class="eyebrow" data-en="TREX S.A. · Investor Relations">TREX S.A. · Relacje inwestorskie</div>
+<h1 class="h-hero" id="h1" data-en="Building a European sports brand">Budujemy europejską markę sportową</h1>
+<div class="row" style="justify-content:space-between;align-items:flex-end;gap:24px">
+<p class="lead" data-en="TREX SPORT training equipment is sold in 10 European Union countries. In 2025 revenue grew 119% to PLN 50.7 million.">Sprzęt treningowy TREX SPORT sprzedajemy w 10 krajach Unii Europejskiej. W 2025 r. przychody wzrosły o 119%, do 50,7 mln zł.</p>
+<div class="row">
+<a class="btn btn--dark" href="#dane" data-en="Latest results">Najnowsze wyniki</a>
+<a class="btn btn--light" href="#ekspansja" data-en="Strategy 2026–27">Strategia 2026–27</a>
+</div>
+</div>
+</section>
+
+<section class="card card--inv c4" aria-labelledby="kurs-h">
+<div class="between"><h2 class="h-card" id="kurs-h" data-en="Share price · NewConnect">Kurs akcji · NewConnect</h2><span class="chip chip--b">▲ [0,0%]</span></div>
+<div class="num"><span data-en="6.80">6,80</span> <small data-en="PLN">zł</small></div>
+<div class="fig" id="spark" role="img" aria-label="Kurs akcji w ostatnich 12 miesiącach — wykres przykładowy" data-en-aria="Share price over the last 12 months — sample chart"></div>
+<div class="stats xs">
+<div><span class="muted" data-en="52-wk low">Min. 52 tyg.</span><b>[—]</b></div>
+<div><span class="muted" data-en="52-wk high">Maks. 52 tyg.</span><b>[—]</b></div>
+<div><span class="muted" data-en="Market cap">Kapitalizacja</span><b>[—]</b></div>
+</div>
+<p class="xs muted" style="margin:0" data-en="08.12.2026 · sample chart, price feed to be confirmed">08.12.2026 · wykres przykładowy, źródło notowań do ustalenia</p>
+</section>
+
+<a class="card media c5 r2" href="#film">
+<img src="assets/img/photo-training.jpg" alt="Trening z hantlem na ławce TREX SPORT" data-en-alt="Dumbbell workout on a TREX SPORT bench">
+<span class="media__bar">
+<span class="play" aria-hidden="true"><svg width="16" height="18" viewBox="0 0 14 16"><path d="M1 0l13 8-13 8z" fill="#000"/></svg></span>
+<span><span class="h-card" style="display:block;font-size:19px;font-weight:900" data-en="Film: TREX in 2027">Film: TREX w 2027 roku</span><span class="small" style="color:#babdba" data-en="Warehouses, fleet and EU expansion">Magazyny, flota i ekspansja w UE</span></span>
+</span>
+</a>
+
+<a class="card card--inv c4" href="#raport">
+<span class="eyebrow" style="color:var(--yellow)" data-en="Latest report · EBI">Najnowszy raport · EBI</span>
+<span class="h-card" style="font-size:24px;line-height:1.25;font-weight:900" data-en="Quarterly report for Q3 2026">Raport kwartalny za III kw. 2026</span>
+<span class="small muted">[14.11.2026 · 08:30]</span>
+<span class="row push" style="gap:8px"><span class="pill">PDF</span><span class="pill">XLSX</span><span class="pill">ZIP</span></span>
+</a>
+
+<section class="card c3" aria-labelledby="ev-h">
+<h2 class="h-card" id="ev-h" data-en="Next event">Najbliższe wydarzenie</h2>
+<div class="num num--date push">[14.02]</div>
+<p class="small" style="margin:0" data-en="Q4 2026 quarterly report">Raport kwartalny za IV kw. 2026</p>
+<div class="row" style="gap:16px"><a class="more" href="#" data-en="+ Add to calendar">+ Dodaj do kalendarza</a><a class="more" href="#" data-en="Calendar">Kalendarium</a></div>
+</section>
+
+<section class="card c7" aria-labelledby="news-h">
+<div class="between"><h2 class="h-card" id="news-h" data-en="News">Aktualności</h2><a class="more" href="#" data-en="All news →">Wszystkie →</a></div>
+<a class="feat lift" href="#">
+<span class="eyebrow" style="color:var(--accent-text)" data-en="Featured · 07.2026">Wyróżnione · 07.2026</span>
+<span class="news-t" data-en="TREX SPORT s.r.o. launches operations in Czechia and Slovakia">TREX SPORT s.r.o. rozpoczyna działalność w Czechach i na Słowacji</span>
+</a>
+<div>
+<a class="news-item" href="#"><span class="xs muted">[—.08.2026]</span><span class="news-t" data-en="H1 2026 revenue: PLN 38.7m (+86.2% y/y)">Przychody w I półroczu 2026 r.: 38,7 mln zł (+86,2% r/r)</span></a>
+<a class="news-item" href="#"><span class="xs muted">19.05.2026</span><span class="news-t" data-en="Investor chat after Q1 2026 results">Czat inwestorski po wynikach za I kw. 2026</span></a>
+<a class="news-item" href="#" style="border-bottom:1px solid var(--line)"><span class="xs muted">[—.2026]</span><span class="news-t" data-en="Media Expert joins TREX SPORT sales channels">Media Expert nowym kanałem sprzedaży TREX SPORT</span></a>
+</div>
+</section>
+</div>
+
+<div class="sec-head" id="dane">
+<h2 class="h-sec" data-en="Key figures">Kluczowe dane</h2>
+<div class="tabs" role="tablist" aria-label="Rodzaj danych" data-en-aria="Data type">
+<button type="button" role="tab" id="t-fin" aria-selected="true" aria-controls="p-fin" data-en="Financial">Finansowe</button>
+<button type="button" role="tab" id="t-op" aria-selected="false" aria-controls="p-op" tabindex="-1" data-en="Operational">Operacyjne</button>
+</div>
+</div>
+
+<div class="grid" id="p-fin" role="tabpanel" aria-labelledby="t-fin">
+<section class="card c6">
+<div class="between"><h3 class="h-card" data-en="Revenue, PLN m">Przychody, mln zł</h3><span class="up small" data-en="+119% y/y in 2025">+119% r/r w 2025</span></div>
+<div class="vbars" aria-hidden="true">
+<div class="vbar"><b data-en="23.1">23,1</b><i style="height:calc((100% - 26px)*.203)"></i></div>
+<div class="vbar now"><b data-en="50.7">50,7</b><i style="height:calc((100% - 26px)*.445)"></i></div>
+<div class="vbar fc"><b>76</b><i style="height:calc((100% - 26px)*.667)"></i></div>
+<div class="vbar fc"><b>114</b><i style="height:calc(100% - 26px)"></i></div>
+</div>
+<div class="vlabels xs muted" aria-hidden="true"><span>2024</span><span>2025</span><span data-en="2026F">2026P</span><span data-en="2027F">2027P</span></div>
+<p class="vh" data-en="Revenue: 2024 PLN 23.1m, 2025 PLN 50.7m, forecast 2026 PLN 76m, forecast 2027 PLN 114m.">Przychody: 2024 23,1 mln zł, 2025 50,7 mln zł, prognoza 2026 76 mln zł, prognoza 2027 114 mln zł.</p>
+<p class="xs muted push" style="margin:0" data-en="Hatched bars: management forecast (2026–27 strategy)">Słupki kreskowane: prognoza zarządu (strategia 2026–27)</p>
+</section>
+<section class="card c3">
+<h3 class="h-card" data-en="EBITDA, PLN m">EBITDA, mln zł</h3>
+<div class="num push">+221%</div>
+<div class="hbar"><span class="muted" data-en="Q1 2025">I kw. 2025</span><i style="width:31%"></i><b data-en="0.81">0,81</b></div>
+<div class="hbar now"><span class="muted" data-en="Q1 2026">I kw. 2026</span><i style="width:100%"></i><b data-en="2.6">2,6</b></div>
+</section>
+<section class="card c3">
+<h3 class="h-card" data-en="Net profit, PLN m">Zysk netto, mln zł</h3>
+<div class="num push">+232%</div>
+<div class="hbar"><span class="muted">2024</span><i style="width:30%"></i><b data-en="0.68">0,68</b></div>
+<div class="hbar now"><span class="muted">2025</span><i style="width:100%"></i><b data-en="2.26">2,26</b></div>
+</section>
+<section class="card c4">
+<h3 class="h-card" data-en="Revenue 2026, PLN m">Przychody 2026, mln zł</h3>
+<div class="hbar"><span class="muted" data-en="Q1">I kw.</span><i style="width:55%;background:var(--yellow)"></i><b data-en="21.3">21,3</b></div>
+<div class="hbar"><span class="muted" data-en="Q2*">II kw.*</span><i style="width:45%;background:var(--yellow)"></i><b data-en="17.5">17,5</b></div>
+<div class="hbar"><span class="muted" data-en="H1">I półr.</span><i style="width:100%;background:var(--ink)"></i><b data-en="38.7">38,7</b></div>
+<p class="xs muted push" style="margin:0" data-en="Year on year: Q1 +88%, Q2 +83.7%, H1 +86.2%. *Preliminary data.">Rok do roku: I kw. +88%, II kw. +83,7%, I półr. +86,2%. *Dane wstępne.</p>
+</section>
+<section class="card c4">
+<h3 class="h-card" data-en="EBITDA forecast, PLN m">Prognoza EBITDA, mln zł</h3>
+<div class="row push" style="gap:32px;align-items:flex-end">
+<div><div class="num" data-en="4.9">4,9</div><span class="small muted" data-en="2026F">2026P</span></div>
+<div><div class="num" style="color:var(--accent-text)" data-en="8.3">8,3</div><span class="small muted" data-en="2027F">2027P</span></div>
+</div>
+<p class="xs muted" style="margin:0" data-en="With revenue of PLN 76m and PLN 114m respectively">Przy przychodach odpowiednio 76 i 114 mln zł</p>
+</section>
+<section class="card card--inv c4 dl">
+<h3 class="h-card" data-en="Download data">Pobierz dane</h3>
+<div class="push">
+<a href="#"><span data-en="Financial data">Dane finansowe</span><span class="pill">XLSX</span></a>
+<a href="#"><span data-en="Q1 2026 results presentation">Prezentacja wyników I kw. 2026</span><span class="pill">PDF</span></a>
+<a href="#"><span>Factsheet 2025</span><span class="pill">PDF</span></a>
+</div>
+</section>
+</div>
+
+<div class="grid" id="p-op" role="tabpanel" aria-labelledby="t-op" hidden>
+<section class="card c4">
+<h3 class="h-card" data-en="EU markets">Rynki UE</h3>
+<div class="num push">10 <small data-en="/ 15 by 2027">/ 15 do 2027</small></div>
+<p class="small muted" style="margin:0" data-en="Active markets; five more in preparation">Rynki aktywne; pięć kolejnych w przygotowaniu</p>
+</section>
+<section class="card c4">
+<h3 class="h-card" data-en="Sales channels">Kanały sprzedaży</h3>
+<div class="row push" style="gap:8px"><span class="pill pill--fill">Allegro</span><span class="pill pill--fill">Amazon</span><span class="pill pill--fill">eBay</span><span class="pill pill--fill">Kaufland</span><span class="pill pill--fill">Decathlon</span><span class="pill pill--fill">Media Expert</span></div>
+<p class="small muted" style="margin:0" data-en="Marketplaces and retail chains">Platformy sprzedażowe i sieci detaliczne</p>
+</section>
+<section class="card c4">
+<h3 class="h-card" data-en="Own online stores">Własne e-sklepy</h3>
+<div class="num push">7</div>
+<p class="small muted" style="margin:0">PL · DE · AT · FR · NL · HU · RO</p>
+</section>
+<section class="card c6">
+<h3 class="h-card">Decathlon</h3>
+<div class="num push">5 <small data-en="countries">krajów</small></div>
+<p class="small muted" style="margin:0" data-en="Poland, Germany, France, Belgium, the Netherlands (since 2025)">Polska, Niemcy, Francja, Belgia, Holandia (od 2025 r.)</p>
+</section>
+<section class="card card--y c6">
+<h3 class="h-card" data-en="New subsidiary">Nowa spółka zależna</h3>
+<div class="num push" style="font-size:clamp(32px,3.4vw,48px)">TREX SPORT s.r.o.</div>
+<p class="small" style="margin:0" data-en="Czechia, since 07.2026: the base for entering Czechia and Slovakia">Czechy, od 07.2026: baza do wejścia na rynek czeski i słowacki</p>
+</section>
+</div>
+
+<div class="sec-head" id="ekspansja">
+<h2 class="h-sec" data-en="Expansion across Europe">Ekspansja w Europie</h2>
+<a class="more" href="#" data-en="Strategy 2026–27 →">Strategia 2026–27 →</a>
+</div>
+<div class="grid">
+<section class="card c7" aria-labelledby="map-h">
+<h3 class="h-card" id="map-h" data-en="10 active markets, 5 more planned">10 rynków aktywnych, 5 kolejnych w planie</h3>
+<div class="tmap" id="tmap" role="img" aria-label="Mapa kafelkowa UE: rynki aktywne i planowane" data-en-aria="EU tile map: active and planned markets"></div>
+<div class="legend push">
+<span><i style="background:var(--ink)"></i><span data-en="Home market">Rynek macierzysty</span></span>
+<span><i style="background:var(--yellow)"></i><span data-en="Active">Aktywny</span></span>
+<span><i style="border:2px dashed var(--ink)"></i><span data-en="Planned">Planowany</span></span>
+<span><i style="background:var(--card-2);border:1px solid var(--line)"></i><span data-en="Other EU">Pozostałe UE</span></span>
+</div>
+</section>
+<section class="card c5" aria-labelledby="tab-h">
+<h3 class="h-card" id="tab-h" data-en="Market × stage">Rynek × etap</h3>
+<div class="scroll"><table id="mtable"></table></div>
+<p class="xs muted push" style="margin:0" data-en="[year] to be completed by IR">[rok] — do uzupełnienia przez IR</p>
+</section>
+</div>
+
+<div class="sec-head">
+<h2 class="h-sec" data-en="History and growth">Historia i wzrost</h2>
+<span class="small muted" data-en="Revenue, PLN m">Przychody, mln zł</span>
+</div>
+<section class="card c12">
+<div class="stairs" aria-hidden="true">
+<div class="step" style="height:20%"><b data-en="23.1">23,1</b></div>
+<div class="step" style="height:44.5%"><b data-en="50.7">50,7</b></div>
+<div class="step fc" style="height:66.7%"><b>76</b><span class="xs" data-en="forecast">prognoza</span></div>
+<div class="step fc" style="height:100%"><b>114</b><span class="xs" data-en="forecast">prognoza</span></div>
+</div>
+<div class="miles">
+<div><h3>2024</h3><p data-en="New name TREX S.A. (12.2023), Allegro, Amazon DE, own online store in Poland, trademark acquisition">Nowa nazwa TREX S.A. (12.2023), Allegro, Amazon DE, własny e-sklep w Polsce, zakup znaków towarowych</p></div>
+<div><h3>2025</h3><p data-en="Decathlon in 5 countries, online store in Germany">Decathlon w 5 krajach, e-sklep w Niemczech</p></div>
+<div><h3 data-en="2026F">2026P</h3><p data-en="Hungary, Romania, Italy, Spain, Media Expert, subsidiary in Czechia">Węgry, Rumunia, Włochy, Hiszpania, Media Expert, spółka w Czechach</p></div>
+<div><h3 data-en="2027F">2027P</h3><p data-en="15 EU markets, PLN 8.3m EBITDA">15 rynków UE, 8,3 mln zł EBITDA</p></div>
+</div>
+</section>
+
+<div class="sec-head">
+<h2 class="h-sec" data-en="Information centres">Centra informacji</h2>
+</div>
+<div class="grid">
+<section class="card c4">
+<h3 class="h-sec" style="font-size:26px" data-en="Results Centre">Centrum Wyników</h3>
+<p class="small muted" style="margin:0" data-en="Figures to download, presentations and quarterly packs.">Dane do pobrania, prezentacje i paczki kwartalne.</p>
+<div class="row push" style="gap:8px"><a class="pill pill--fill" href="#" data-en="Financial data">Dane finansowe</a><a class="pill pill--fill" href="#" data-en="Presentations">Prezentacje</a><a class="pill pill--fill" href="#">Factsheet</a><a class="pill pill--fill" href="#" data-en="ZIP packs">Paczki ZIP</a><a class="pill pill--fill" href="#" data-en="Investor chat">Czat</a></div>
+</section>
+<section class="card c4">
+<h3 class="h-sec" style="font-size:26px" data-en="Media Centre">Media Centrum</h3>
+<p class="small muted" style="margin:0" data-en="Press releases, coverage and brand materials.">Komunikaty, publikacje o spółce i materiały marki.</p>
+<div class="row push" style="gap:8px"><a class="pill pill--fill" href="#" data-en="Press releases">Komunikaty prasowe</a><a class="pill pill--fill" href="#" data-en="In the media">Media o nas</a><a class="pill pill--fill" href="#" data-en="Industry news">Media o branży</a><a class="pill pill--fill" href="#" data-en="Downloads">Do pobrania</a></div>
+</section>
+<section class="card c4">
+<h3 class="h-sec" style="font-size:26px" data-en="Knowledge Centre">Centrum Wiedzy</h3>
+<p class="small muted" style="margin:0" data-en="Strategy, markets and answers to common questions.">Strategia, rynki i odpowiedzi na częste pytania.</p>
+<div class="row push" style="gap:8px"><a class="pill pill--fill" href="#" data-en="Strategy">Strategia</a><a class="pill pill--fill" href="#" data-en="Markets">Rynek</a><a class="pill pill--fill" href="#">FAQ</a><a class="pill pill--fill" href="#" data-en="Information documents">Dokumenty informacyjne</a></div>
+</section>
+</div>
+
+<div class="sec-head" id="film">
+<h2 class="h-sec" data-en="Corporate film">Film korporacyjny</h2>
+</div>
+<div class="grid">
+<div class="card media c7" style="min-height:420px">
+<img src="assets/img/photo-training.jpg" alt="Kadr zastępczy filmu: trening z produktami TREX SPORT" data-en-alt="Placeholder frame for the film: training with TREX SPORT products">
+<span class="media__bar"><span class="play" aria-hidden="true"><svg width="16" height="18" viewBox="0 0 14 16"><path d="M1 0l13 8-13 8z" fill="#000"/></svg></span><span class="small" data-en="Premiere: [date] · [duration]">Premiera: [data] · [czas]</span></span>
+</div>
+<section class="card c5">
+<h3 class="h-sec" style="font-size:30px" data-en="TREX in 2027">TREX w 2027 roku</h3>
+<p class="lead" style="font-size:19px" data-en="Trucks carrying the TREX SPORT logo, warehouses and Alseno, drone shots that turn into a map of Europe with the company's markets.">Ciężarówki z logo TREX SPORT, magazyny i Alseno, ujęcia z drona, które przechodzą w mapę Europy z rynkami spółki.</p>
+<p class="small muted" style="margin:0" data-en="The film shows where the 2026–27 strategy is taking the company. A short loop of it will play in the hero.">Film pokazuje kierunek rozwoju ze strategii 2026–27. Krótka pętla z filmu trafi do hero strony.</p>
+</section>
+</div>
+
+<div class="grid" style="margin-top:64px" id="raport">
+<section class="card card--b c7" aria-labelledby="nl-h">
+<h2 class="h-sec" id="nl-h" data-en="Report alerts">Alerty o raportach</h2>
+<p class="small" style="margin:0" data-en="An email on the day each ESPI/EBI report is published. No spam, unsubscribe anytime.">E-mail w dniu publikacji każdego raportu ESPI/EBI. Bez spamu, wypis jednym kliknięciem.</p>
+<form id="nl" class="push" style="display:flex;flex-direction:column;gap:12px" novalidate>
+<label class="vh" for="nl-mail" data-en="Email address">Adres e-mail</label>
+<div class="nl"><input id="nl-mail" type="email" autocomplete="email" placeholder="twoj@email.pl" required><button class="btn btn--dark" type="submit" data-en="Subscribe">Zapisz</button></div>
+<label class="check" for="nl-ok"><input id="nl-ok" type="checkbox" required><span data-en="I agree to receive IR notifications from TREX S.A.">Zgadzam się na otrzymywanie powiadomień IR od TREX S.A.</span></label>
+<p class="ok" id="nl-msg" role="status" style="margin:0"></p>
+</form>
+</section>
+<section class="card card--inv c5" aria-labelledby="ir-h">
+<h2 class="h-card" id="ir-h" data-en="Investor contact">Kontakt dla inwestorów</h2>
+<p style="margin:0;font:900 26px/1.2 var(--f-d)">K. Koczwara</p>
+<p class="small muted" style="margin:0" data-en="President of the Management Board">Prezeska Zarządu</p>
+<p style="margin:0;font-size:19px">biuro@trexsa.pl</p>
+<div class="push xs muted" style="border-top:1px solid #3b3b3b;padding-top:14px;line-height:1.7">
+<span data-en="Authorised Adviser: AUTORYZOWANI.PL PSA">Autoryzowany Doradca: AUTORYZOWANI.PL PSA</span><br>
+<span data-en="Market Maker: DM BDM S.A.">Animator Emitenta: DM BDM S.A.</span>
+</div>
+</section>
+</div>
+</main>
+
+<footer class="foot" id="foot"></footer>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
