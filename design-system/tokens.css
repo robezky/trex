@@ -102,6 +102,19 @@
   --util-height: 38px;
   --header-height: 84px;
   --measure: 68ch;
+  --post-margin: 64px;
+  --story-safe-top: 250px;
+  --story-safe-bottom: 340px;
+  --email-width: 600px;
+  --fmt-post-square: 1 / 1;
+  --fmt-post-portrait: 4 / 5;
+  --fmt-story: 9 / 16;
+  --fmt-link: 1.91 / 1;
+  --fmt-video: 16 / 9;
+  --fmt-banner: 2 / 1;
+  --fmt-li-cover: 1128 / 191;
+  --fmt-x-header: 3 / 1;
+  --fmt-avatar: 1 / 1;
   --font-display: "TacticSans", "Arial Black", sans-serif;
   --font-text: "Myriad Pro", "Source Sans 3", "Segoe UI", sans-serif;
 }
@@ -126,3 +139,13 @@
 .body-xs { font-family: var(--font-text); font-size: 15px; line-height: 22px; font-weight: 400; }
 .caption { font-family: var(--font-text); font-size: 13px; line-height: 18px; font-weight: 400; }
 .data { font-family: var(--font-text); font-size: 15px; line-height: 20px; font-weight: 400; }
+.social-t1 { font-family: var(--font-display); font-size: 62px; line-height: 72px; font-weight: 700; letter-spacing: 0; }
+.social-t2 { font-family: var(--font-text); font-size: 31px; line-height: 35px; font-weight: 400; letter-spacing: 0; }
+.social-t3 { font-family: var(--font-display); font-size: 156px; line-height: 156px; font-weight: 700; letter-spacing: 0; }
+.banner-t3 { font-family: var(--font-display); font-size: 75px; line-height: 1.1; font-weight: 700; letter-spacing: 0; }
+.banner-t4 { font-family: var(--font-text); font-size: 30px; line-height: 1.2; font-weight: 400; letter-spacing: 0; }
+.post-title { font-family: var(--font-display); font-size: 72px; line-height: 80px; font-weight: 700; letter-spacing: -0.01em; }
+.post-figure { font-family: var(--font-display); font-size: 200px; line-height: 180px; font-weight: 700; letter-spacing: -0.03em; }
+.post-text { font-family: var(--font-text); font-size: 34px; line-height: 46px; font-weight: 400; letter-spacing: 0; }
+.post-label { font-family: var(--font-text); font-size: 24px; line-height: 30px; font-weight: 400; letter-spacing: 0.32em; }
+.post-meta { font-family: var(--font-text); font-size: 24px; line-height: 30px; font-weight: 400; letter-spacing: 0; }
