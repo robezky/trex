@@ -406,9 +406,9 @@ a.tx-tile:hover { transform: translateY(-4px); }
 }
 
 /* =====================================================================
-   KOMUNIKACJA – grafiki social, banery, wideo, blog, informacja prasowa, e-mail
+   KOMUNIKACJA GIEŁDOWA – grafiki social TREX S.A., wideo, blog, informacja prasowa, e-mail
    Grafiki (.tx-art) mają stałe wymiary w px pliku (np. 1200×1200) i stałą typografię
-   (social-*, banner-*, post-*); w podglądzie skaluje je .tx-ab (--w, --h, --s).
+   (post-*); w podglądzie skaluje je .tx-ab (--w, --h, --s).
    ===================================================================== */
 .tx-ab { --s: .3; position: relative; flex: none; width: calc(var(--w) * var(--s) * 1px); height: calc(var(--h) * var(--s) * 1px); overflow: hidden; }
 .tx-ab > .tx-art { position: absolute; left: 0; top: 0; transform: scale(var(--s)); transform-origin: 0 0; }
@@ -422,22 +422,7 @@ a.tx-tile:hover { transform: translateY(-4px); }
 .tx-art__scrim { position: absolute; inset: 0; background: var(--scrim); }
 .tx-art__mono { filter: grayscale(1) contrast(1.05) brightness(.6); }
 
-/* --- TREX SPORT (księga znaku): zdjęcie + przyciemnienie + wersaliki + narożnik --- */
-.tx-art--brand { background: var(--trex-black); color: var(--trex-white); }
-.tx-art__txt { position: absolute; z-index: 1; text-transform: uppercase; max-width: calc(100% - 2 * var(--post-margin)); }
-.tx-art__txt .social-t2 { color: var(--trex-yellow); margin-top: 6px; }
-.tx-art__txt .social-t3 + .social-t3 { margin-top: 0; }
-.tx-art__txt--c { left: 50%; top: 50%; transform: translate(-50%, -50%); text-align: center; white-space: nowrap; }
-.tx-art__txt--tl { left: var(--post-margin); top: var(--post-margin); }
-.tx-art__txt--tr { right: var(--post-margin); top: var(--post-margin); text-align: right; }
-.tx-art__txt--bl { left: var(--post-margin); bottom: var(--post-margin); }
-.tx-art__txt--br { right: var(--post-margin); bottom: calc(135px + var(--post-margin)); text-align: right; }
-.tx-y { color: var(--trex-yellow); }
-.tx-b { color: var(--trex-blue); }
 .tx-art .tx-corner { z-index: 2; }
-.tx-corner--logo { width: 298px; aspect-ratio: 298 / 120; }
-.tx-corner--logo .tx-corner__mark { left: 24%; top: 30%; width: 66%; }
-.tx-art--story .tx-corner { bottom: var(--story-safe-bottom); }
 
 /* --- TREX S.A. (v2): ciemny pas z poświatą i kropkami albo jasny z siatką --- */
 .tx-art--ir { display: flex; flex-direction: column; padding: var(--post-margin); color: var(--ink); background: radial-gradient(calc(var(--w) * .8px) calc(var(--h) * .6px) at 88% 8%, var(--glow), transparent 70%), radial-gradient(var(--pattern-dot) 1.6px, transparent 2px) 0 0 / 32px 32px, var(--surface); }
@@ -490,12 +475,6 @@ a.tx-tile:hover { transform: translateY(-4px); }
 .tx-safe--bottom { bottom: 0; height: var(--story-safe-bottom); }
 .tx-safe--box { left: 0; bottom: 0; right: auto; }
 
-/* --- Baner www 2560×1280 (księga znaku s. 32–34) --- */
-.tx-art--banner::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #0f0f0f00 30%, #0f0f0fe6 64%); }
-.tx-art--banner .tx-art__txt { left: 58%; top: 50%; transform: translateY(-50%); }
-.tx-art--banner .banner-t4 { color: var(--trex-white); margin-top: 6px; }
-.tx-art__cta { display: inline-block; margin-top: 44px; background: var(--trex-yellow); color: var(--trex-black); font: 700 30px/1 var(--font-display); padding: 26px 48px; text-transform: uppercase; }
-
 /* --- Wideo: miniatura, belka z podpisem, plansza końcowa --- */
 .tx-lower { position: absolute; left: 120px; bottom: 120px; z-index: 2; display: flex; flex-direction: column; gap: 8px; padding: 30px 44px 32px; background: var(--surface-glass); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); border: 1px solid var(--glass-line); border-radius: var(--radius-md); color: var(--trex-white); }
 .tx-lower::before { content: ""; position: absolute; left: 44px; top: 0; width: 96px; height: 6px; background: var(--accent); }
@@ -508,7 +487,6 @@ a.tx-tile:hover { transform: translateY(-4px); }
 .tx-avatar { position: relative; width: 400px; height: 400px; display: grid; place-items: center; }
 .tx-avatar img { width: 56%; }
 .tx-avatar--sa { background: var(--trex-black); }
-.tx-avatar--sport { background: var(--trex-yellow); }
 .tx-ab--round { border-radius: 50%; }
 
 /* --- Post jako całość: opis + grafika (wzór treści) --- */
@@ -626,3 +604,72 @@ a.tx-tile:hover { transform: translateY(-4px); }
 .tx-art--split .post-label { color: var(--accent-text); text-transform: uppercase; }
 .tx-art__bug { position: absolute; z-index: 2; top: 64px; right: 64px; height: 40px; width: auto; }
 .tx-article__by i, .tx-postcard__who i { box-shadow: inset 0 0 0 1px var(--line-strong); }
+
+/* --- Zaślepka zdjęcia spółki (magazyn, zespół, zarząd) – do podmiany na materiały z sesji --- */
+.tx-ph { display: grid; place-items: center; text-align: center; padding: 16px; background: repeating-linear-gradient(135deg, #ffffff0a 0 14px, transparent 14px 28px), #262626; color: var(--trex-grey); font-size: 14px; }
+.tx-art .tx-ph { font-size: 30px; }
+.tx-art__ph-bg { position: absolute; inset: 0; }
+
+/* --- Posty giełdowe: komunikat ESPI/EBI --- */
+.tx-art__sys { display: flex; align-items: center; flex-wrap: wrap; gap: 20px 28px; }
+.tx-art__sys b { font: 700 56px/1 var(--font-display); letter-spacing: .06em; padding: 16px 24px 12px; border: 3px solid currentColor; border-radius: 8px; color: var(--accent-text); }
+.tx-art__sys span { font: 700 44px/1.1 var(--font-display); }
+.tx-art__sys time { font-size: 30px; line-height: 1.2; color: var(--ink-muted); }
+.tx-art__files { display: flex; flex-wrap: wrap; gap: 14px; }
+.tx-art__files span { font: 700 24px/1 var(--font-display); letter-spacing: .08em; padding: 14px 18px 12px; border-radius: 6px; background: var(--accent-tint); color: var(--accent-text); }
+.tx-art__files span.is-data { background: var(--secondary-tint); color: var(--link); }
+
+/* --- Wyniki w skrócie: siatka 2×2 --- */
+.tx-art__kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 56px; }
+.tx-art__kpis > div { border-top: 3px solid var(--line-strong); padding-top: 24px; }
+.tx-art__kpis > div:first-child { border-top-color: var(--accent); }
+.tx-art__kpis b { display: block; font: 700 80px/1 var(--font-display); letter-spacing: -.02em; white-space: nowrap; }
+.tx-art__kpis b small { font-size: .42em; letter-spacing: 0; margin-left: .1em; }
+.tx-art__kpis span { display: block; font-size: 28px; line-height: 36px; color: var(--ink-muted); margin-top: 12px; }
+.tx-art__kpis em { font-style: normal; color: var(--positive); }
+
+/* --- Realizacja prognozy --- */
+.tx-art__prog { display: flex; flex-direction: column; gap: 18px; }
+.tx-art__prog-row { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; font-size: 28px; color: var(--ink-muted); }
+.tx-art__scale { display: grid; grid-template-columns: repeat(3, 1fr); font-size: 24px; color: var(--ink-muted); }
+.tx-art__scale span:nth-child(2) { text-align: center; }
+.tx-art__scale span:last-child { text-align: right; }
+.tx-art__prog-row b { font: 700 44px/1 var(--font-display); color: var(--ink); white-space: nowrap; }
+.tx-art__track { position: relative; height: 56px; border-radius: 8px; overflow: hidden; background: var(--surface-raised); box-shadow: inset 0 0 0 2px var(--glass-line); }
+.tx-art[data-theme="light"] .tx-art__track { box-shadow: inset 0 0 0 2px var(--line); }
+.tx-art__track i { position: absolute; inset: 0 auto 0 0; width: var(--p); background: var(--accent); }
+.tx-art__track::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent calc(50% - 1px), var(--ink-muted) 0 calc(50% + 1px), transparent 0); opacity: .5; }
+
+/* --- Kalendarz inwestora --- */
+.tx-art__cal { display: flex; flex-direction: column; border-top: 2px solid var(--ink); }
+.tx-art__cal > div { display: grid; grid-template-columns: 330px 1fr; gap: 32px; padding: 30px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.tx-art__cal time { font: 700 40px/1 var(--font-display); white-space: nowrap; }
+.tx-art__cal p { font-size: 32px; line-height: 42px; }
+.tx-art__cal small { display: block; margin-top: 8px; font-size: 22px; line-height: 28px; letter-spacing: .24em; text-transform: uppercase; color: var(--ink-muted); }
+.tx-art__cal .is-next time { color: var(--accent-text); }
+
+/* --- Kamienie milowe (oś pionowa) --- */
+.tx-art__tl { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.tx-art__tl li { position: relative; display: grid; grid-template-columns: 200px 1fr; gap: 36px; padding: 0 0 30px 48px; }
+.tx-art__tl li::before { content: ""; position: absolute; left: 8px; top: 18px; bottom: -6px; width: 2px; background: var(--glass-line); }
+.tx-art[data-theme="light"] .tx-art__tl li::before { background: var(--line); }
+.tx-art__tl li::after { content: ""; position: absolute; left: 0; top: 8px; width: 18px; height: 18px; border-radius: 50%; background: var(--ink); }
+.tx-art__tl li.is-now::after { background: var(--accent); }
+.tx-art__tl li.is-goal::after { background: none; box-shadow: inset 0 0 0 3px var(--accent); }
+.tx-art__tl li:last-child { padding-bottom: 0; }
+.tx-art__tl li:last-child::before { content: none; }
+.tx-art__tl time { font: 700 32px/1.15 var(--font-display); white-space: nowrap; }
+.tx-art__tl li.is-goal time { color: var(--accent-text); }
+.tx-art__tl span { font-size: 29px; line-height: 37px; color: var(--ink-muted); }
+.tx-art__tl b { color: var(--ink); font-weight: 400; }
+
+/* --- Okładka wydarzenia 1776×444 --- */
+.tx-art--wide { flex-direction: row; align-items: stretch; gap: 64px; }
+.tx-art--wide img { align-self: flex-start; }
+.tx-art--wide > div { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+.tx-art__date { margin-left: auto; text-align: right; justify-content: flex-end !important; }
+.tx-art__date b { display: block; font: 700 120px/.95 var(--font-display); letter-spacing: -.03em; white-space: nowrap; }
+.tx-art__date span { display: block; font-size: 32px; line-height: 40px; color: var(--ink-muted); }
+.tx-art__date::after { content: ""; display: block; width: 120px; height: 8px; margin: 22px 0 0 auto; background: var(--accent); }
+.tx-art--split > .tx-ph { display: grid; justify-content: center; align-content: center; padding: 32px; }
+.tx-art--split > div > img { align-self: flex-start; }
