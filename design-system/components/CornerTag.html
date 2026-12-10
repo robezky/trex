@@ -1,0 +1,32 @@
+<!doctype html>
+<html data-theme="light" lang="pl">
+<head><link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../bundle.css"><script>(function(){var t=new URLSearchParams(location.search).get('theme');if(t)document.documentElement.setAttribute('data-theme',t);addEventListener('message',function(e){if(e.data&&e.data.dsTheme)document.documentElement.setAttribute('data-theme',e.data.dsTheme)});})();</script><meta charset="utf-8"><title>CornerTag — podgląd</title>
+<style>
+  .wrap { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--space-5); padding: var(--space-5); }
+  .frame { position: relative; height: 252px; overflow: hidden; background: #0f0f0f; }
+  .frame img.bg { width: 100%; height: 100%; object-fit: cover; }
+  .frame .scr { position: absolute; inset: 0; background: var(--scrim); }
+  .frame .t { position: absolute; left: var(--space-5); top: 50%; transform: translateY(-50%); color: #fff; text-transform: uppercase; }
+  .plain { position: relative; height: 252px; background: var(--trex-graphite); }
+</style></head>
+<body>
+<div class="wrap">
+  <div class="frame" data-theme="dark">
+    <img class="bg" src="../assets/Imagery/photo-training.jpg" alt="">
+    <div class="scr"></div>
+    <p class="t heading-2">Crush your limits</p>
+    <div class="tx-corner" aria-hidden="true">
+      <svg viewBox="0 0 210 135" preserveAspectRatio="none"><polygon class="tx-corner__band" points="57,0 198,0 141,135 0,135"/><polygon class="tx-corner__band" points="182,92 210,92 210,135 164,135"/></svg>
+      <img class="tx-corner__mark" src="../assets/Logos/tx-sygnet-black.png" alt="">
+    </div>
+  </div>
+  <div class="plain">
+    <div class="tx-corner tx-corner--sm" aria-hidden="true">
+      <svg viewBox="0 0 210 135" preserveAspectRatio="none"><polygon class="tx-corner__band" points="57,0 198,0 141,135 0,135"/><polygon class="tx-corner__band" points="182,92 210,92 210,135 164,135"/></svg>
+      <img class="tx-corner__mark" src="../assets/Logos/tx-sygnet-black.png" alt="">
+    </div>
+    <p class="caption" style="position:absolute;left:16px;top:16px;color:var(--trex-grey)">Wariant mały – 120 px (karty, kafle)</p>
+  </div>
+</div>
+</body>
+</html>

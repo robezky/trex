@@ -1,0 +1,34 @@
+<!doctype html>
+<html data-theme="light" lang="pl">
+<head><link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../bundle.css"><script>(function(){var t=new URLSearchParams(location.search).get('theme');if(t)document.documentElement.setAttribute('data-theme',t);addEventListener('message',function(e){if(e.data&&e.data.dsTheme)document.documentElement.setAttribute('data-theme',e.data.dsTheme)});})();</script><meta charset="utf-8"><title>Logo — podgląd</title>
+<style>
+  .wrap { padding: var(--space-5); display: grid; gap: var(--space-5); }
+  .row { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: var(--space-3); }
+  .cell { display: grid; place-items: center; min-height: 170px; position: relative; padding: var(--space-5); }
+  .cell .caption { position: absolute; left: var(--space-3); bottom: var(--space-2); }
+  .y { background: var(--trex-yellow); } .g { background: var(--trex-graphite); } .k { background: #0f0f0f; } .w { background: var(--trex-white); border: 1px solid var(--line); }
+  .clear { outline: 1px dashed var(--negative); outline-offset: 14px; }
+  .mins { display: flex; gap: var(--space-7); align-items: flex-end; color: var(--ink-muted); }
+  .mins div { display: grid; gap: var(--space-2); justify-items: start; }
+</style></head>
+<body>
+<div class="wrap">
+  <div class="row">
+    <div class="cell w"><img class="clear" src="../assets/Logos/trex-sport-logo-black.png" alt="TREX SPORT" style="height:72px"><span class="caption tx-muted">Podstawowa · czarna</span></div>
+    <div class="cell k"><img class="clear" src="../assets/Logos/trex-sport-logo-white.png" alt="TREX SPORT" style="height:56px"><span class="caption" style="color:var(--trex-grey)">Negatyw · biała</span></div>
+    <div class="cell y"><img src="../assets/Logos/tx-sygnet-black.png" alt="TX" style="height:56px"><span class="caption" style="color:#000">Sygnet na żółtym</span></div>
+  </div>
+  <div class="row" style="grid-template-columns: 1.3fr 1fr 1fr">
+    <div class="cell w" style="min-height:96px"><img src="../assets/Logos/trex-sport-horizontal-black.png" alt="TREX SPORT" style="height:22px"><span class="caption tx-muted">Alternatywna (pozioma) · nagłówek www</span></div>
+    <div class="cell g" style="min-height:96px"><img src="../assets/Logos/trex-sport-horizontal-white.png" alt="TREX SPORT" style="height:22px"><span class="caption" style="color:var(--trex-grey)">Pozioma · negatyw</span></div>
+    <div class="cell k" style="min-height:96px"><img src="../assets/Logos/tx-sygnet-white.png" alt="TX" style="height:36px"><span class="caption" style="color:var(--trex-grey)">Sygnet · favicon, social</span></div>
+  </div>
+  <div class="mins caption">
+    <div><img src="../assets/Logos/trex-sport-horizontal-black.png" alt="" style="height:15px">min. 15 px wys. (pozioma)</div>
+    <div><img src="../assets/Logos/trex-sport-logo-black.png" alt="" style="height:40px">min. 40 px (podstawowa)</div>
+    <div><img src="../assets/Logos/tx-sygnet-black.png" alt="" style="height:30px">min. 30 px (sygnet)</div>
+    <div style="margin-left:auto"><span style="display:inline-block;width:28px;border-top:1px dashed var(--negative)"></span> pole ochronne = h (wysokość „SPORT”)</div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!doctype html>
+<html data-theme="light" lang="pl">
+<head><link rel="stylesheet" href="../tokens.css"><link rel="stylesheet" href="../bundle.css"><script>(function(){var t=new URLSearchParams(location.search).get('theme');if(t)document.documentElement.setAttribute('data-theme',t);addEventListener('message',function(e){if(e.data&&e.data.dsTheme)document.documentElement.setAttribute('data-theme',e.data.dsTheme)});})();</script>
+<meta charset="utf-8">
+<title>TREX SPORT — Design System</title>
+<style>
+  html, body { margin: 0; height: 100%; }
+  body { background: var(--surface); color: var(--ink); overflow: hidden; }
+  .cover { position: relative; width: 960px; height: 336px; overflow: hidden; }
+  .band { position: absolute; left: 0; top: 0; width: 960px; height: 112px; }
+  .band svg { display: block; width: 960px; height: 112px; }
+  .deep { fill: var(--ink); rx: var(--radius-lg); }
+  .yellow { fill: var(--trex-yellow); rx: var(--radius-2xl); }
+  .blue { fill: var(--trex-blue); rx: var(--radius-lg); }
+  .grey { fill: var(--trex-grey); rx: var(--radius-2xl); }
+  .dot { fill: var(--trex-blue); }
+  .words { position: absolute; left: var(--space-6); bottom: var(--space-6); max-width: 900px; }
+  .name { margin: 0; font-family: var(--font-display); font-size: 64px; line-height: .95; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); }
+  .tag { margin: var(--space-3) 0 0 2px; font-family: var(--font-text); font-size: 14px; line-height: 20px; color: var(--ink-muted); }
+</style>
+</head>
+<body>
+<div class="cover">
+  <div class="band" aria-hidden="true">
+    <svg viewBox="0 0 960 112" width="960" height="112">
+      <!--
+        blocks      ink slab 352 (the dark data band of v2) · trex-yellow tile 320 (the identity, largest hue) · trex-blue tile 80 (glow, plans, links) · trex-grey tile bleeding off the right edge (brand grey, chart-base) — ≈ 33% of 960×336
+        arrangement one strip of flush modular tiles across the top (top-band skeleton: "TREX SPORT —" at 64px is wider than 440px), gaps space-4 like the Bento grid
+        pattern     dot grid, from the README's "kropki 22 px i niebieska poświata w hero" (precise, technical): 56 trex-blue dots r=2 at a space-5 pitch inside the ink slab
+        scales      gaps space-4 (16); dot pitch space-5 (24); band height space-10 − space-4 (112); corners radius-lg (16) and radius-2xl (28, the Bento tile)
+      -->
+      <rect class="deep" x="0" y="0" width="352" height="112" rx="16"/>
+      <circle class="dot" cx="24" cy="20" r="2"/><circle class="dot" cx="24" cy="44" r="2"/><circle class="dot" cx="24" cy="68" r="2"/><circle class="dot" cx="24" cy="92" r="2"/><circle class="dot" cx="48" cy="20" r="2"/><circle class="dot" cx="48" cy="44" r="2"/><circle class="dot" cx="48" cy="68" r="2"/><circle class="dot" cx="48" cy="92" r="2"/><circle class="dot" cx="72" cy="20" r="2"/><circle class="dot" cx="72" cy="44" r="2"/><circle class="dot" cx="72" cy="68" r="2"/><circle class="dot" cx="72" cy="92" r="2"/><circle class="dot" cx="96" cy="20" r="2"/><circle class="dot" cx="96" cy="44" r="2"/><circle class="dot" cx="96" cy="68" r="2"/><circle class="dot" cx="96" cy="92" r="2"/><circle class="dot" cx="120" cy="20" r="2"/><circle class="dot" cx="120" cy="44" r="2"/><circle class="dot" cx="120" cy="68" r="2"/><circle class="dot" cx="120" cy="92" r="2"/><circle class="dot" cx="144" cy="20" r="2"/><circle class="dot" cx="144" cy="44" r="2"/><circle class="dot" cx="144" cy="68" r="2"/><circle class="dot" cx="144" cy="92" r="2"/><circle class="dot" cx="168" cy="20" r="2"/><circle class="dot" cx="168" cy="44" r="2"/><circle class="dot" cx="168" cy="68" r="2"/><circle class="dot" cx="168" cy="92" r="2"/><circle class="dot" cx="192" cy="20" r="2"/><circle class="dot" cx="192" cy="44" r="2"/><circle class="dot" cx="192" cy="68" r="2"/><circle class="dot" cx="192" cy="92" r="2"/><circle class="dot" cx="216" cy="20" r="2"/><circle class="dot" cx="216" cy="44" r="2"/><circle class="dot" cx="216" cy="68" r="2"/><circle class="dot" cx="216" cy="92" r="2"/><circle class="dot" cx="240" cy="20" r="2"/><circle class="dot" cx="240" cy="44" r="2"/><circle class="dot" cx="240" cy="68" r="2"/><circle class="dot" cx="240" cy="92" r="2"/><circle class="dot" cx="264" cy="20" r="2"/><circle class="dot" cx="264" cy="44" r="2"/><circle class="dot" cx="264" cy="68" r="2"/><circle class="dot" cx="264" cy="92" r="2"/><circle class="dot" cx="288" cy="20" r="2"/><circle class="dot" cx="288" cy="44" r="2"/><circle class="dot" cx="288" cy="68" r="2"/><circle class="dot" cx="288" cy="92" r="2"/><circle class="dot" cx="312" cy="20" r="2"/><circle class="dot" cx="312" cy="44" r="2"/><circle class="dot" cx="312" cy="68" r="2"/><circle class="dot" cx="312" cy="92" r="2"/><circle class="dot" cx="336" cy="20" r="2"/><circle class="dot" cx="336" cy="44" r="2"/><circle class="dot" cx="336" cy="68" r="2"/><circle class="dot" cx="336" cy="92" r="2"/>
+      <rect class="yellow" x="368" y="0" width="320" height="112" rx="28"/>
+      <rect class="blue" x="704" y="0" width="80" height="112" rx="16"/>
+      <rect class="grey" x="800" y="0" width="200" height="112" rx="28"/>
+    </svg>
+  </div>
+  <div class="words">
+    <h1 class="name">TREX SPORT —<br>Design System</h1>
+    <p class="tag">Księga znaku i system strony relacji inwestorskich: v2 i moduły Bento.</p>
+  </div>
+</div>
+</body>
+</html>
